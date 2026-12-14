@@ -1,6 +1,7 @@
 package src;
 
 import java.time.Instant;
+import java.time.Duration;
 import java.util.Scanner;
 
 public class Timer {
@@ -12,8 +13,10 @@ public class Timer {
 
         sc.nextLine();
         Instant endTime = Instant.now();
-        double result = endTime - startTime;
-        System.out.println("Your time ran for " + endTime);
+        Duration duration = Duration.between(startTime, endTime);
+        long seconds = duration.getSeconds();
+        long min = duration.toMinutes(); 
+        System.out.println("Your time ran for " + min + ":" + seconds);
     }
 
 }

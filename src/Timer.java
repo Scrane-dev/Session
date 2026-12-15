@@ -6,6 +6,7 @@ import java.util.Scanner;
 
 public class Timer {
     static Scanner sc = new Scanner(System.in);
+
     public static void start() {
         boolean isRunniing = true;
         Instant startTime = Instant.now();
@@ -14,9 +15,10 @@ public class Timer {
         sc.nextLine();
         Instant endTime = Instant.now();
         Duration duration = Duration.between(startTime, endTime);
-        long seconds = duration.getSeconds();
-        long min = duration.toMinutes(); 
-        System.out.println("Your time ran for " + min + ":" + seconds);
+        long seconds = duration.getSeconds() % 60;
+        long min = duration.toMinutes();
+        System.out.printf("Your time ran for %02d:%02d", min, seconds);
+        System.out.println();
     }
 
 }

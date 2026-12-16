@@ -3,9 +3,9 @@ A command-line tool in Java called session (or grind) that does one job well:
 
 session start [minutes] — starts a timed focus block and records it when it ends (or when you run session stop).
 session log — shows today’s total focused minutes and a short list of sessions.
-session week — shows the last 7 days with daily totals and a simple streak count (days with at least 45 focused minutes).
 
-Store the data in a plain text file or a tiny SQLite database in the user’s home directory. No GUI, no web, no accounts, no extra features.
+Store the data in a plain text file
+.
 Why this exact project
 
 It is small enough that you can finish a working version in a few focused days.

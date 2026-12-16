@@ -3,7 +3,7 @@ package src;
 import java.util.Scanner;
 
 public class Session {
-    public static void main(String args[]) {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
         boolean running = true;
@@ -16,7 +16,6 @@ public class Session {
                     Timer.start();
                     break;
                 case 2:
-                    running = false;
                     break;
                 case 3:
                     running = false;

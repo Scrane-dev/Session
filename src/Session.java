@@ -16,7 +16,6 @@ public class Session {
                     Timer.start();
                     break;
                 case 2:
-                    running = false;
                     break;
                 case 3:
                     running = false;

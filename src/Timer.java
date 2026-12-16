@@ -8,7 +8,6 @@ public class Timer {
     static Scanner sc = new Scanner(System.in);
 
     public static void start() {
-        boolean isRunniing = true;
         Instant startTime = Instant.now();
         System.out.println("Timer started.\nTo end the timer press enter.");
 

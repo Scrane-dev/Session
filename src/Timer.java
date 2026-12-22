@@ -1,6 +1,7 @@
 package src;
 
 import java.time.Instant;
+import java.time.LocalDate;
 import java.time.DateTimeException;
 import java.time.Duration;
 import java.util.Scanner;
@@ -22,14 +23,16 @@ public class Timer {
 
         sc.nextLine();
         timerDisplayInst.stop();
-        // timerDisplayThread.interrupt();
+
         Instant endTime = Instant.now();
         Duration duration = Duration.between(startTime, endTime);
+
         long seconds = duration.getSeconds() % 60;
         long min = duration.toMinutes();
-        String dateTimeRecord = duration.toString();
+        LocalDate date = LocalDate.now();
+
         String total = String.format("%02d:%02d", min, seconds);
-        Logger.log(dateTimeRecord);
+        Logger.log();
         System.out.printf("\rYour time ran for %s%n", total);
         System.out.println();
 

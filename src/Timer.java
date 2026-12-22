@@ -29,10 +29,10 @@ public class Timer {
 
         long seconds = duration.getSeconds() % 60;
         long min = duration.toMinutes();
-        LocalDate date = LocalDate.now();
+        String date = LocalDate.toString(LocalDate.now());
 
-        String total = String.format("%02d:%02d", min, seconds);
-        Logger.log();
+        String total = String.format("%s %02d:%02d", date, min, seconds);
+        Logger.log(total);
         System.out.printf("\rYour time ran for %s%n", total);
         System.out.println();
 

@@ -20,7 +20,7 @@ public class Session {
                         Timer.start();
                         break;
                     case 2:
-                        Log.readLog();
+                        Logger.readLog();
                         break;
                     case 3:
                         running = false;

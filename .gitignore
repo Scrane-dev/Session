@@ -1,0 +1,26 @@
+# Compiled class files
+bin/
+*.class
+
+# Generated log
+log.txt
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional
+# target/
+# build/
+# .gradle/

@@ -1,4 +1,4 @@
-package src;
+package sessiontimer;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;

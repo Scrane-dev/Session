@@ -1,4 +1,4 @@
-package src;
+package sessiontimer;
 
 import java.time.Instant;
 import java.time.Duration;
@@ -39,6 +39,7 @@ public class TimerDisplay implements Runnable {
                 break;
             }
         }
+        System.out.println();
     }
 
 }

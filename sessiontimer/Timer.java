@@ -1,4 +1,4 @@
-package src;
+package sessiontimer;
 
 import java.time.Instant;
 import java.time.LocalDate;
@@ -29,11 +29,11 @@ public class Timer {
 
         long seconds = duration.getSeconds() % 60;
         long min = duration.toMinutes();
-        String date = LocalDate.toString(LocalDate.now());
+        String date = LocalDate.now().toString();
 
         String total = String.format("%s %02d:%02d", date, min, seconds);
         Logger.log(total);
-        System.out.printf("\rYour time ran for %s%n", total);
+        System.out.printf("\rYour time ran for %02d:%02d%n", min, seconds);
         System.out.println();
 
     }
